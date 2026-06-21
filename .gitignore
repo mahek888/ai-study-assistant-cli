@@ -1,2 +1,19 @@
+# Environment variable
 .env
+
+# Python cache
 __pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Virtual environments
+venv/
+.venv/
+
+# History / local files
+history.json
